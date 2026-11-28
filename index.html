@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Yannick-Messayèm Salamy — Community Manager, Content Creator, Vidéographe</title>
+  <meta name="description" content="Portfolio de Yannick-Messayèm Salamy : community management, création de contenu, infographie, vidéo, vibe coding et vidéo IA. Basé à Abidjan." />
+  <meta name="theme-color" content="#04060d" />
+  <meta property="og:title" content="Yannick-Messayèm Salamy — Portfolio" />
+  <meta property="og:description" content="Community Manager · Content Creator · Infographiste · Vidéographe · Vibe codeur · Créateur vidéo IA" />
+  <meta property="og:image" content="media/photos/mg_8220.webp" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2304060d'/><text x='50%25' y='58%25' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='26' fill='%233d8bff'>YMS</text></svg>" />
+  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+  <!-- Intro -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__mark">YMS</span>
+      <span class="loader__count" id="loaderCount">0</span>
+    </div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" data-sound>YMS<span>.</span></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="#competences" data-sound>Compétences</a>
+      <a href="#parcours" data-sound>Parcours</a>
+      <a href="#contact" data-sound>Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--small" data-sound>Travaillons ensemble</a>
+  </header>
+
+  <main id="top">
+    <!-- Accueil -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="eyebrow reveal"><span class="dot"></span> Disponible pour de nouveaux projets</p>
+        <h1 class="hero__title">
+          <span class="line"><span class="word" id="firstName"></span></span>
+          <span class="line"><span class="word word--blue" id="lastName"></span></span>
+        </h1>
+        <p class="hero__role reveal">
+          <span id="roleText"></span><span class="caret">|</span>
+        </p>
+        <p class="hero__pitch reveal" id="pitch"></p>
+        <div class="hero__ctas reveal">
+          <a href="#competences" class="btn" data-sound>Explorer mes compétences <span class="arrow">→</span></a>
+          <a href="#contact" class="btn btn--ghost" data-sound>Me contacter</a>
+        </div>
+      </div>
+      <div class="hero__visual reveal">
+        <div class="portrait" id="portrait">
+          <div class="portrait__ring"></div>
+          <img id="heroPhoto" alt="Portrait de Yannick-Messayèm Salamy" />
+        </div>
+        <div class="badge badge--a">📍 Abidjan</div>
+        <div class="badge badge--b">⚡ 2+ ans d'expérience</div>
+      </div>
+      <a href="#competences" class="scroll-hint" aria-label="Défiler vers les compétences" data-sound><span></span></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+
+    <!-- Compétences -->
+    <section class="section" id="competences">
+      <div class="section__head">
+        <p class="eyebrow reveal">01 — Compétences</p>
+        <h2 class="section__title reveal">Six savoir-faire.<br /><span class="blue">Cliquez pour voir.</span></h2>
+        <p class="section__lead reveal">Chaque compétence ouvre une sélection de mes créations et ce que je peux apporter à votre marque.</p>
+      </div>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <!-- Chiffres -->
+    <section class="stats" id="stats"></section>
+
+    <!-- Parcours -->
+    <section class="section" id="parcours">
+      <div class="section__head">
+        <p class="eyebrow reveal">02 — Parcours</p>
+        <h2 class="section__title reveal">Expérience <span class="blue">&amp; formation</span></h2>
+      </div>
+      <div class="career">
+        <ol class="timeline" id="timeline"></ol>
+        <aside class="career__side">
+          <div class="card reveal">
+            <h3>Formation</h3>
+            <ul class="edu" id="education"></ul>
+          </div>
+          <div class="card reveal">
+            <h3>Outils</h3>
+            <ul class="chips" id="tools"></ul>
+          </div>
+          <div class="card reveal">
+            <h3>Langues</h3>
+            <div class="lang"><span>Français</span><span class="lang__bar"><i style="width:100%"></i></span><em>Natif</em></div>
+            <div class="lang"><span>Anglais</span><span class="lang__bar"><i style="width:55%"></i></span><em>Intermédiaire</em></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <p class="eyebrow reveal">03 — Contact</p>
+      <h2 class="contact__title reveal">Un projet&nbsp;?<br /><span class="blue">Parlons-en.</span></h2>
+      <p class="section__lead reveal">Page à animer, vidéo à produire, identité visuelle ou application à créer : écrivez-moi, je réponds rapidement.</p>
+      <div class="contact__actions reveal" id="contactActions"></div>
+      <p class="contact__loc reveal" id="location"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Yannick-Messayèm Salamy</span>
+    <span>Conçu et codé par moi, avec l'IA.</span>
+  </footer>
+
+  <!-- Bouton son -->
+  <button class="sound" id="soundToggle" aria-pressed="true" aria-label="Activer ou couper le son">
+    <span class="sound__bars"><i></i><i></i><i></i><i></i></span>
+    <span class="sound__label">Son</span>
+  </button>
+
+  <!-- Panneau d'une compétence -->
+  <div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle" hidden>
+    <div class="panel__scroll" id="panelScroll">
+      <button class="panel__close" id="panelClose" aria-label="Fermer" data-sound>
+        <span></span><span></span>
+      </button>
+      <div class="panel__content" id="panelContent"></div>
+    </div>
+  </div>
+
+  <!-- Visionneuse -->
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Visionneuse" hidden>
+    <button class="viewer__close" id="viewerClose" aria-label="Fermer" data-sound>×</button>
+    <button class="viewer__nav viewer__nav--prev" id="viewerPrev" aria-label="Précédent" data-sound>‹</button>
+    <button class="viewer__nav viewer__nav--next" id="viewerNext" aria-label="Suivant" data-sound>›</button>
+    <figure class="viewer__figure">
+      <div class="viewer__media" id="viewerMedia"></div>
+      <figcaption id="viewerCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

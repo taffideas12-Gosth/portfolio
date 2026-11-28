@@ -1,0 +1,222 @@
+/*
+ * Contenu du portfolio : textes, compétences et créations.
+ * Pour modifier le site, c'est ce fichier qu'il faut changer.
+ */
+
+// Vidéos hébergées sur Google Drive (dossier « BY ME » partagé par lien)
+const drive = (id) => ({
+  embed: `https://drive.google.com/file/d/${id}/preview`,
+  thumb: `https://drive.google.com/thumbnail?id=${id}&sz=w1280`,
+});
+
+window.PROFILE = {
+  name: "Yannick-Messayèm Salamy",
+  first: "Yannick-Messayèm",
+  last: "Salamy",
+  roles: ["Community Manager", "Content Creator", "Infographiste", "Vidéographe", "Vibe codeur", "Créateur vidéo IA"],
+  pitch:
+    "Je donne aux marques une présence qui se voit et qui se retient : des visuels forts, des vidéos qui captent, des pages qui vivent. Basé à Abidjan, disponible pour vos projets.",
+  email: "yannicksalamy@gmail.com",
+  phones: [
+    { label: "+225 07 18 88 67 24", tel: "+2250718886724" },
+    { label: "+225 01 70 28 55 35", tel: "+2250170285535" },
+  ],
+  location: "Cocody, Riviera Faya — Abidjan",
+  photo: "media/photos/mg_8220.webp",
+  photoAlt: "media/photos/mg_8237.webp",
+  stats: [
+    { value: 2, suffix: "+", label: "ans d'expérience en gestion de réseaux sociaux" },
+    { value: 6, suffix: "", label: "plateformes gérées au quotidien" },
+    { value: 10, suffix: "+", label: "marques accompagnées" },
+  ],
+};
+
+window.SKILLS = [
+  {
+    id: "cm",
+    title: "Community Manager",
+    tagline: "Des pages qui vivent et une audience qui répond.",
+    icon: "community",
+    intro:
+      "Depuis plus de deux ans, je pilote la présence en ligne de marques sur Facebook, Instagram, TikTok, LinkedIn, YouTube et X. Ligne éditoriale, calendrier de publication, création des contenus, réponse aux abonnés et suivi des performances : je prends la page en main de bout en bout, avec un objectif clair, faire grandir l'engagement.",
+    points: ["Stratégie et ligne éditoriale", "Calendrier de publication", "Gestion de la communauté", "Publicité en ligne", "Analyse de performance", "Veille médias"],
+    blocks: [
+      {
+        type: "clients",
+        title: "Quelques marques que j'ai animées",
+        items: [
+          {
+            name: "Ivoire Paintball Club",
+            desc: "Identité de page affirmée : textures africaines, typographies brutes et photos terrain pour donner envie de venir jouer chaque semaine.",
+            images: ["ipc-objectif", "ipc-motivation", "ipc-week-end", "ipc-octobre", "ipc-defis", "ipc-team-vs"],
+          },
+          {
+            name: "Finéo by ADEC",
+            desc: "Deux ans de community management pour une néobanque : valeurs de marque, temps forts du mois et mise en avant de l'application.",
+            images: ["fineo-novembre", "fineo-ambition", "fineo-octobre", "fineo-succes", "fineo-determination"],
+          },
+          {
+            name: "Mwiza by O'Coquette",
+            desc: "Lancement d'une marque de mode : nouvelle collection, mises en scène produit et offres promotionnelles.",
+            images: ["mwiza-collection-blanche", "mwiza-polaroid", "mwiza-promo", "mwiza-septembre"],
+          },
+          {
+            name: "Bhétégnoa Festival",
+            desc: "Une série éditoriale pour expliquer le festival et fédérer la communauté autour de la culture bhété.",
+            images: ["bhetegnoa-panel-day", "bhetegnoa-info"],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "content",
+    title: "Content Creator",
+    tagline: "Des contenus pensés pour arrêter le scroll.",
+    icon: "spark",
+    intro:
+      "Reels, stories, récaps d'événements, formats courts et rythmés : je crée des contenus taillés pour chaque réseau. De l'idée au montage final, je pense chaque seconde pour accrocher dès le premier plan et donner envie de rester jusqu'au bout.",
+    points: ["Reels et TikTok", "Récaps d'événements", "Stories", "Motion design", "Sous-titres dynamiques", "Tendances"],
+    blocks: [
+      {
+        type: "videos",
+        title: "Formats réseaux sociaux",
+        items: [
+          { title: "Ivoire Paintball Club — Reel", client: "Ivoire Paintball Club", src: "media/videos/ipc-reel.mp4", poster: "media/posters/ipc-reel.jpg", vertical: true },
+          { title: "Conspiration ou 1X ?", client: "Ivoire Paintball Club", src: "media/videos/ipc-conspiration.mp4", poster: "media/posters/ipc-conspiration.jpg", vertical: true },
+          { title: "Excellent mois d'octobre", client: "Ivoire Paintball Club", src: "media/videos/ipc-octobre.mp4", poster: "media/posters/ipc-octobre.jpg", vertical: true },
+          { title: "Instant Pub", client: "Publicité", ...drive("1tgv4_1081nLDz9izIaY12JLw9yT3s_Qi") },
+          { title: "Recap SM Total", client: "Récap réseaux sociaux", ...drive("1RUWdYsb7WKmbI43SDuckEKhoHSLSi1og") },
+        ],
+      },
+    ],
+  },
+  {
+    id: "design",
+    title: "Infographiste",
+    tagline: "Des visuels qui imposent une marque.",
+    icon: "pen",
+    intro:
+      "Affiches, flyers, dépliants, pochettes, logos et visuels pour les réseaux : je construis des images qui racontent une marque au premier regard. Hiérarchie claire, couleurs maîtrisées et un vrai sens du détail, pour des supports aussi efficaces sur un écran que sur papier.",
+    points: ["Affiches et flyers", "Dépliants", "Pochettes d'album", "Logos", "Visuels réseaux sociaux", "Cartes d'anniversaire"],
+    blocks: [
+      {
+        type: "gallery",
+        title: "Sélection de créations",
+        items: [
+          { src: "queen-body-depliant", title: "Queen Body — Dépliant", wide: true },
+          { src: "queen-body-pause-beaute", title: "Queen Body — Pause beauté" },
+          { src: "bhetegnoa-affiche", title: "Bhétégnoa Festival — Affiche" },
+          { src: "jr-christ-single", title: "JR Christ — « Je vois la distinction »" },
+          { src: "queen-body-avant-apres", title: "Queen Body — C'est l'heure de votre pause" },
+          { src: "anniv-anne-esther", title: "Anniversaire — Anne-Esther Zagbayou" },
+          { src: "queen-body-flyer", title: "Queen Body — Flyer recto verso", wide: true },
+          { src: "bhetegnoa-grande-verite", title: "Bhétégnoa — L'heure de la grande vérité" },
+          { src: "mwiza-nouvelle-collection", title: "Mwiza — Nouvelle collection" },
+          { src: "queen-body-services", title: "Queen Body — Nos services" },
+          { src: "jr-christ-cover", title: "JR Christ — Pochette" },
+          { src: "anniv-emilienne", title: "Anniversaire — Emilienne Leussa" },
+          { src: "top-cabine-bonus", title: "Top Cabine — C'est mardi, y'a bonus" },
+          { src: "qtentik-saveur-logo", title: "Qtentik Saveur — Logo", wide: true },
+        ],
+      },
+    ],
+  },
+  {
+    id: "video",
+    title: "Vidéographe",
+    tagline: "Prise de vue, montage, étalonnage.",
+    icon: "camera",
+    intro:
+      "Caméra en main ou devant la timeline, je donne du rythme et de l'émotion à vos images. Publicités, interviews, récaps d'événements et contenus institutionnels : je filme, je monte et j'étalonne pour livrer des vidéos propres, lisibles et qui servent votre message.",
+    points: ["Prise de vue", "Montage vidéo", "Étalonnage", "Interviews", "Publicités", "Couverture d'événements"],
+    blocks: [
+      {
+        type: "videos",
+        title: "Réalisations",
+        items: [
+          { title: "Les Cours Thémis", client: "Publicité", ...drive("1Bn1EoaggG8Fg9vbITRJwiHzic15sk1rV") },
+          { title: "AGC — 40 jours", client: "Assemblée Grâce Confondante", src: "media/videos/agc-40-jours.mp4", poster: "media/posters/agc-40-jours.jpg" },
+          { title: "Recap Event", client: "Couverture d'événement", ...drive("1xSpXjlVhfKTDc1RfPdocz7GNOmwhc_ME") },
+          { title: "Interview", client: "Interview", ...drive("1m79HkdGqK82OLIUnkkHkbwc3xAYUq2gs") },
+          { title: "Le Brunch des femmes épanouies", client: "Intro événement", src: "media/videos/brunch-intro.mp4", poster: "media/posters/brunch-intro.jpg" },
+          { title: "Projet 1008", client: "Réalisation", ...drive("1iRq15x4rV6zFpHyrxPZrkt4zHLcxGFTZ") },
+          { title: "Projet 1031", client: "Réalisation", ...drive("1gEYuMerkT85jaI4ZZ9IPrtK1POM41197") },
+        ],
+      },
+    ],
+  },
+  {
+    id: "code",
+    title: "Vibe codeur",
+    tagline: "Des idées transformées en applications.",
+    icon: "code",
+    intro:
+      "Je conçois des sites et des applications web en m'appuyant sur l'intelligence artificielle. Je pars d'un besoin concret, je définis le parcours et l'identité, puis je pilote le développement jusqu'à une application en ligne, testée et utilisable. Ce portfolio en est d'ailleurs un exemple.",
+    points: ["Applications web", "Sites vitrines", "PWA mobile", "Identité et parcours", "Développement assisté par IA", "Mise en ligne"],
+    blocks: [
+      {
+        type: "projects",
+        title: "Projets",
+        items: [
+          {
+            name: "Kliiine",
+            kind: "Application web (PWA)",
+            desc: "Marketplace qui met en relation clients et prestataires de nettoyage, d'hygiène et d'entretien en Côte d'Ivoire : recherche sur carte, demandes de devis, avis vérifiés, abonnements prestataires, paiements et régie publicitaire.",
+            tags: ["Next.js", "Supabase", "PWA", "Cartographie"],
+            url: "https://kliiine.vercel.app",
+            logo: "media/projects/kliiine-logo.png",
+          },
+          {
+            name: "MAM — Moi Au Moins",
+            kind: "Application web",
+            desc: "Application web conçue et mise en ligne de bout en bout, de l'idée au déploiement.",
+            tags: ["Next.js", "Supabase"],
+            url: "https://moi-au-moins-mu.vercel.app",
+          },
+          {
+            name: "Ce portfolio",
+            screen: "YMS",
+            kind: "Site vitrine interactif",
+            desc: "Motion design, sons d'interface et galeries interactives : un site pensé comme une expérience, pour présenter mon travail.",
+            tags: ["HTML", "CSS", "JavaScript", "Web Audio"],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: "ai",
+    title: "Créateur vidéo IA",
+    tagline: "L'IA au service d'images impossibles à tourner.",
+    icon: "ai",
+    intro:
+      "Je crée des vidéos et des visuels générés par intelligence artificielle : personnages réalistes, avatars qui parlent, scènes publicitaires. Cela permet de produire vite, sans tournage, des contenus crédibles et à l'image de votre marque.",
+    points: ["Vidéos générées par IA", "Avatars parlants", "Publicités IA", "Images IA réalistes", "Prompting avancé"],
+    blocks: [
+      {
+        type: "videos",
+        title: "Créations IA",
+        items: [
+          { title: "Queen Body — Spot IA", client: "Queen Body", src: "media/videos/queen-body-ia.mp4", poster: "media/posters/queen-body-ia.jpg", vertical: true },
+          { title: "Queen Body — Avatar parlant", client: "Queen Body", src: "media/videos/femme-ia.mp4", poster: "media/posters/femme-ia.jpg", vertical: true },
+        ],
+      },
+    ],
+  },
+];
+
+window.TIMELINE = [
+  { period: "Avril 2025 — aujourd'hui", role: "Community Manager & créateur de contenu", org: "Freelance", text: "Création de contenu, montage vidéo, gestion de pages et infographie pour plusieurs marques." },
+  { period: "Mai 2023 — Avril 2025", role: "Community Manager", org: "ADEC SA (Finéo)", text: "Gestion des réseaux sociaux (Facebook, Instagram, X, LinkedIn, YouTube, TikTok), création de contenus vidéo et visuels, veille médias et hausse de l'engagement." },
+  { period: "Juin — Septembre 2023", role: "Chargé Back Office Digital", org: "ADEC SA", text: "Gestion des réclamations et de la base clients, création de contenus pour le département commercial." },
+  { period: "Mai 2022 — Mai 2023", role: "Stagiaire Back Office Digital", org: "ADEC SA", text: "Suivi des réclamations, gestion clientèle et WhatsApp Banking." },
+];
+
+window.EDUCATION = [
+  { year: "2024", title: "Certification Community Management", org: "D-Classroom" },
+  { year: "2021 — 2022", title: "BTS Communication & Ressources Humaines", org: "Institut des Hautes Études et du Management Samuel Ouly" },
+  { year: "2019", title: "Baccalauréat littéraire", org: "Lycée Tiapani Dominique" },
+];
+
+window.TOOLS = ["CapCut Pro", "Canva Pro", "Adobe Express", "Lightroom", "ProPresenter", "Outils d'IA générative"];
