@@ -13,6 +13,8 @@
     return `media/${folder}/${name}.webp`;
   };
 
+  const WA_SVG = '<svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.37 9.37 0 0 1 9.42 9.44c0 5.2-4.23 9.43-9.43 9.43m8.03-17.46A11.3 11.3 0 0 0 12.05.7C5.8.7.7 5.79.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.3l5.72-1.5a11.3 11.3 0 0 0 5.72 1.46h.01c6.25 0 11.34-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02"/></svg>';
+
   const ICONS = {
     community: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg>',
     spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/><circle cx="12" cy="12" r="2.5"/></svg>',
@@ -37,17 +39,12 @@
     .map((s) => `<div class="stat reveal"><b data-count="${s.value}" data-suffix="${esc(s.suffix)}">0${esc(s.suffix)}</b><span>${esc(s.label)}</span></div>`)
     .join("");
 
-  $("#timeline").innerHTML = window.TIMELINE.map(
-    (t) => `<li class="reveal"><span class="period">${esc(t.period)}</span><h3>${esc(t.role)} <span class="org">· ${esc(t.org)}</span></h3><p>${esc(t.text)}</p></li>`
-  ).join("");
-  $("#education").innerHTML = window.EDUCATION.map((e) => `<li><b>${esc(e.year)}</b><span>${esc(e.title)}</span><em>${esc(e.org)}</em></li>`).join("");
-  $("#tools").innerHTML = window.TOOLS.map((t) => `<li>${esc(t)}</li>`).join("");
 
   const wa = P.phones[0].tel.replace("+", "");
   $("#contactActions").innerHTML = `
     <a class="btn" href="mailto:${P.email}" data-sound>✉️ ${esc(P.email)}</a>
     <button class="btn btn--ghost" id="copyMail" data-sound>Copier l'e-mail</button>
-    <a class="btn btn--ghost" href="https://wa.me/${wa}" target="_blank" rel="noopener" data-sound>💬 WhatsApp</a>
+    <a class="btn btn--ghost" href="https://wa.me/${wa}" target="_blank" rel="noopener" data-sound>${WA_SVG} WhatsApp</a>
     ${P.phones.map((p) => `<a class="btn btn--ghost" href="tel:${p.tel}" data-sound>📞 ${esc(p.label)}</a>`).join("")}`;
   $("#copyMail").addEventListener("click", async () => {
     try {
@@ -195,8 +192,58 @@
     bindSounds(panelContent);
   }
 
+  function renderCV() {
+    viewerList = [];
+    const wa = P.phones[0].tel.replace("+", "");
+    panelContent.innerHTML = `
+      <div class="cv">
+        <header class="cv-head stagger">
+          <img class="cv-photo" src="${P.photoFull}" alt="Yannick-Messayèm Salamy" />
+          <div>
+            <p class="eyebrow">Curriculum vitæ</p>
+            <h2 class="p-title" id="panelTitle">${esc(P.first)}<br /><span class="blue">${esc(P.last)}</span></h2>
+            <p class="p-tag">${P.roles.map(esc).join(" · ")}</p>
+            <ul class="cv-contact">
+              <li><a href="mailto:${P.email}">✉️ ${esc(P.email)}</a></li>
+              ${P.phones.map((p) => `<li><a href="tel:${p.tel}">📞 ${esc(p.label)}</a></li>`).join("")}
+              <li>📍 ${esc(P.location)}</li>
+            </ul>
+            <div class="cv-actions">
+              <button class="btn" data-print data-sound>⬇️ Télécharger / imprimer</button>
+              <a class="btn btn--ghost" href="https://wa.me/${wa}" target="_blank" rel="noopener" data-sound>${WA_SVG} WhatsApp</a>
+            </div>
+          </div>
+        </header>
+
+        <section class="cv-sec stagger">
+          <h3 class="p-block__title">Profil</h3>
+          <p class="p-intro cv-intro">${esc(P.pitch)}</p>
+        </section>
+
+        <div class="cv-grid">
+          <section class="cv-sec stagger">
+            <h3 class="p-block__title">Expérience</h3>
+            <ol class="timeline">${window.TIMELINE.map((t) => `<li><span class="period">${esc(t.period)}</span><h3>${esc(t.role)} <span class="org">· ${esc(t.org)}</span></h3><p>${esc(t.text)}</p></li>`).join("")}</ol>
+          </section>
+          <aside class="career__side stagger">
+            <div class="card"><h3>Formation</h3><ul class="edu">${window.EDUCATION.map((e) => `<li><b>${esc(e.year)}</b><span>${esc(e.title)}</span><em>${esc(e.org)}</em></li>`).join("")}</ul></div>
+            <div class="card"><h3>Outils</h3><ul class="chips">${window.TOOLS.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>
+            <div class="card"><h3>Langues</h3>${window.LANGUAGES.map((l) => `<div class="lang"><span>${esc(l.name)}</span><span class="lang__bar"><i style="width:${l.value}%"></i></span><em>${esc(l.level)}</em></div>`).join("")}</div>
+          </aside>
+        </div>
+
+        <section class="cv-sec stagger">
+          <h3 class="p-block__title">Compétences</h3>
+          <div class="cv-skills">${SKILLS.map((sk) => `<button class="cv-skill" data-goto="${sk.id}" data-sound><span class="skill__icon">${ICONS[sk.icon]}</span><strong>${esc(sk.title)}</strong><small>${sk.points.slice(0, 4).map(esc).join(" · ")}</small></button>`).join("")}</div>
+        </section>
+      </div>`;
+    panelContent.querySelectorAll(".stagger").forEach((el, k) => (el.style.transitionDelay = `${0.25 + Math.min(k, 6) * 0.08}s`));
+    $("#panelScroll").scrollTop = 0;
+    bindSounds(panelContent);
+  }
+
   function openPanel(id, evt) {
-    const sk = SKILLS.find((s) => s.id === id);
+    const sk = id === "cv" ? "cv" : SKILLS.find((s) => s.id === id);
     if (!sk) return;
     currentSkill = sk;
     lastFocus = document.activeElement;
@@ -204,7 +251,7 @@
     const y = evt && evt.clientY ? evt.clientY : window.innerHeight / 2;
     panel.style.setProperty("--ox", `${x}px`);
     panel.style.setProperty("--oy", `${y}px`);
-    renderPanel(sk);
+    if (sk === "cv") renderCV(); else renderPanel(sk);
     panel.hidden = false;
     document.body.classList.add("is-locked");
     requestAnimationFrame(() => requestAnimationFrame(() => panel.classList.add("is-open")));
@@ -242,12 +289,17 @@
       }, reduced ? 0 : 350);
       return;
     }
+    if (e.target.closest("[data-print]")) { window.print(); return; }
     if (e.target.closest("[data-close]")) {
       e.preventDefault();
       closePanel(true);
       setTimeout(() => $("#contact").scrollIntoView({ behavior: reduced ? "auto" : "smooth" }), 400);
     }
   });
+
+  document.querySelectorAll("[data-open-cv]").forEach((a) =>
+    a.addEventListener("click", (e) => { e.preventDefault(); openPanel("cv", e); })
+  );
 
   /* ---------- Visionneuse ---------- */
   const viewer = $("#viewer");
@@ -408,7 +460,7 @@
     setTimeout(() => loader.remove(), 1000);
     typeRole();
     const hash = location.hash.slice(1);
-    if (SKILLS.some((s) => s.id === hash)) setTimeout(() => openPanel(hash), 500);
+    if (hash === "cv" || SKILLS.some((s) => s.id === hash)) setTimeout(() => openPanel(hash), 500);
   }
   if (reduced) {
     finishIntro();

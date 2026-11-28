@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#04060d" />
   <meta property="og:title" content="Yannick-Messayèm Salamy — Portfolio" />
   <meta property="og:description" content="Community Manager · Content Creator · Infographiste · Vidéographe · Vibe codeur · Créateur vidéo IA" />
-  <meta property="og:image" content="media/photos/mg_8220.webp" />
+  <meta property="og:image" content="media/photos/portrait-full.webp" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2304060d'/><text x='50%25' y='58%25' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='26' fill='%233d8bff'>YMS</text></svg>" />
   <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
@@ -31,7 +31,7 @@
     <a href="#top" class="nav__logo" data-sound>YMS<span>.</span></a>
     <nav class="nav__links" aria-label="Navigation principale">
       <a href="#competences" data-sound>Compétences</a>
-      <a href="#parcours" data-sound>Parcours</a>
+      <a href="#cv" data-open-cv data-sound>CV</a>
       <a href="#contact" data-sound>Contact</a>
     </nav>
     <a href="#contact" class="btn btn--small" data-sound>Travaillons ensemble</a>
@@ -52,7 +52,7 @@
         <p class="hero__pitch reveal" id="pitch"></p>
         <div class="hero__ctas reveal">
           <a href="#competences" class="btn" data-sound>Explorer mes compétences <span class="arrow">→</span></a>
-          <a href="#contact" class="btn btn--ghost" data-sound>Me contacter</a>
+          <a href="#cv" class="btn btn--ghost" data-open-cv data-sound>📄 Mon CV</a>
         </div>
       </div>
       <div class="hero__visual reveal">
@@ -61,7 +61,7 @@
           <img id="heroPhoto" alt="Portrait de Yannick-Messayèm Salamy" />
         </div>
         <div class="badge badge--a">📍 Abidjan</div>
-        <div class="badge badge--b">⚡ 2+ ans d'expérience</div>
+        <div class="badge badge--b">⚡ 3+ ans d'expérience</div>
       </div>
       <a href="#competences" class="scroll-hint" aria-label="Défiler vers les compétences" data-sound><span></span></a>
     </section>
@@ -81,29 +81,15 @@
     <!-- Chiffres -->
     <section class="stats" id="stats"></section>
 
-    <!-- Parcours -->
-    <section class="section" id="parcours">
-      <div class="section__head">
-        <p class="eyebrow reveal">02 — Parcours</p>
-        <h2 class="section__title reveal">Expérience <span class="blue">&amp; formation</span></h2>
-      </div>
-      <div class="career">
-        <ol class="timeline" id="timeline"></ol>
-        <aside class="career__side">
-          <div class="card reveal">
-            <h3>Formation</h3>
-            <ul class="edu" id="education"></ul>
-          </div>
-          <div class="card reveal">
-            <h3>Outils</h3>
-            <ul class="chips" id="tools"></ul>
-          </div>
-          <div class="card reveal">
-            <h3>Langues</h3>
-            <div class="lang"><span>Français</span><span class="lang__bar"><i style="width:100%"></i></span><em>Natif</em></div>
-            <div class="lang"><span>Anglais</span><span class="lang__bar"><i style="width:55%"></i></span><em>Intermédiaire</em></div>
-          </div>
-        </aside>
+    <!-- CV -->
+    <section class="cv-band" id="parcours">
+      <div class="cv-band__inner reveal">
+        <div>
+          <p class="eyebrow">02 — Parcours</p>
+          <h2 class="section__title">Mon <span class="blue">CV</span></h2>
+          <p class="section__lead">Expérience, formation, compétences, outils et langues : tout mon parcours en un clic.</p>
+        </div>
+        <a href="#cv" class="btn cv-band__btn" data-open-cv data-sound>📄 Voir mon CV <span class="arrow">→</span></a>
       </div>
     </section>
 

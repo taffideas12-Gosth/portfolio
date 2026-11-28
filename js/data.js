@@ -22,10 +22,10 @@ window.PROFILE = {
     { label: "+225 01 70 28 55 35", tel: "+2250170285535" },
   ],
   location: "Cocody, Riviera Faya — Abidjan",
-  photo: "media/photos/mg_8220.webp",
-  photoAlt: "media/photos/mg_8237.webp",
+  photo: "media/photos/portrait.webp",
+  photoFull: "media/photos/portrait-full.webp",
   stats: [
-    { value: 2, suffix: "+", label: "ans d'expérience en gestion de réseaux sociaux" },
+    { value: 3, suffix: "+", label: "ans d'expérience en gestion de réseaux sociaux" },
     { value: 6, suffix: "", label: "plateformes gérées au quotidien" },
     { value: 10, suffix: "+", label: "marques accompagnées" },
   ],
@@ -38,7 +38,7 @@ window.SKILLS = [
     tagline: "Des pages qui vivent et une audience qui répond.",
     icon: "community",
     intro:
-      "Depuis plus de deux ans, je pilote la présence en ligne de marques sur Facebook, Instagram, TikTok, LinkedIn, YouTube et X. Ligne éditoriale, calendrier de publication, création des contenus, réponse aux abonnés et suivi des performances : je prends la page en main de bout en bout, avec un objectif clair, faire grandir l'engagement.",
+      "Depuis plus de trois ans, je pilote la présence en ligne de marques sur Facebook, Instagram, TikTok, LinkedIn, YouTube et X. Ligne éditoriale, calendrier de publication, création des contenus, réponse aux abonnés et suivi des performances : je prends la page en main de bout en bout, avec un objectif clair, faire grandir l'engagement.",
     points: ["Stratégie et ligne éditoriale", "Calendrier de publication", "Gestion de la communauté", "Publicité en ligne", "Analyse de performance", "Veille médias"],
     blocks: [
       {
@@ -220,3 +220,8 @@ window.EDUCATION = [
 ];
 
 window.TOOLS = ["CapCut Pro", "Canva Pro", "Adobe Express", "Lightroom", "ProPresenter", "Outils d'IA générative"];
+
+window.LANGUAGES = [
+  { name: "Français", level: "Natif", value: 100 },
+  { name: "Anglais", level: "Intermédiaire", value: 55 },
+];
