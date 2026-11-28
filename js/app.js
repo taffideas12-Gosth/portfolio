@@ -117,7 +117,7 @@
   function renderBlock(b) {
     let html = `<div class="p-block stagger"><h3 class="p-block__title">${esc(b.title)}</h3>`;
     if (b.type === "gallery") {
-      html += `<div class="gallery">${b.items
+      html += `<div class="gallery${b.compact ? " gallery--compact" : ""}">${b.items
         .map((it) => `<button class="tile" data-view="${viewerList.push({ kind: "img", src: imgPath(it.src), title: it.title }) - 1}"><img src="${imgPath(it.src)}" alt="${esc(it.title)}" loading="lazy" /><span class="tile__cap">${esc(it.title)}</span></button>`)
         .join("")}</div>`;
     }

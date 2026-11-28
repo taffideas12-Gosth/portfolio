@@ -42,6 +42,15 @@ window.SKILLS = [
     points: ["Stratégie et ligne éditoriale", "Calendrier de publication", "Gestion de la communauté", "Publicité en ligne", "Analyse de performance", "Veille médias"],
     blocks: [
       {
+        type: "gallery",
+        title: "Pages que je gère",
+        compact: true,
+        items: [
+          { src: "media/cm/adec-page.webp", title: "ADEC SA — 20 K abonnés et 274 K vues de reels" },
+          { src: "media/cm/pages-gerees.webp", title: "Pages gérées : Shiplog International, Mwiza, 37 12 Studio, JR Christ Music, O'djêguêli Pro, Église Vases d'honneur" },
+        ],
+      },
+      {
         type: "clients",
         title: "Quelques marques que j'ai animées",
         items: [
@@ -52,7 +61,7 @@ window.SKILLS = [
           },
           {
             name: "Finéo by ADEC",
-            desc: "Deux ans de community management pour une néobanque : valeurs de marque, temps forts du mois et mise en avant de l'application.",
+            desc: "Deux ans de community management pour une néobanque : valeurs de marque, temps forts du mois et mise en avant de l'application. Page ADEC SA : 20 K abonnés et 274 K vues de reels.",
             images: ["fineo-novembre", "fineo-ambition", "fineo-octobre", "fineo-succes", "fineo-determination"],
           },
           {
@@ -85,7 +94,6 @@ window.SKILLS = [
           { title: "Ivoire Paintball Club — Reel", client: "Ivoire Paintball Club", src: "media/videos/ipc-reel.mp4", poster: "media/posters/ipc-reel.jpg", vertical: true },
           { title: "Conspiration ou 1X ?", client: "Ivoire Paintball Club", src: "media/videos/ipc-conspiration.mp4", poster: "media/posters/ipc-conspiration.jpg", vertical: true },
           { title: "Excellent mois d'octobre", client: "Ivoire Paintball Club", src: "media/videos/ipc-octobre.mp4", poster: "media/posters/ipc-octobre.jpg", vertical: true },
-          { title: "Instant Pub", client: "Publicité", ...drive("1tgv4_1081nLDz9izIaY12JLw9yT3s_Qi") },
           { title: "Recap SM Total", client: "Récap réseaux sociaux", ...drive("1RUWdYsb7WKmbI43SDuckEKhoHSLSi1og") },
         ],
       },

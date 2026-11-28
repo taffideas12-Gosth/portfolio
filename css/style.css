@@ -466,3 +466,4 @@ ul, ol { list-style: none; }
   .cv-sec { margin-top: 28px; }
   .timeline li { padding-bottom: 18px; }
 }
+.gallery--compact { columns: 2 260px; max-width: 900px; }
