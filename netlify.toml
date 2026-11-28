@@ -1,5 +1,5 @@
 # Configuration Netlify : le site est statique, aucun build nécessaire.
-# Si le dépôt entier est relié à Netlify, indiquer « portfolio » comme dossier de base.
+# Le site est à la racine de ce dépôt : Netlify publie la branche main telle quelle.
 [build]
   publish = "."
 
