@@ -467,3 +467,10 @@ ul, ol { list-style: none; }
   .timeline li { padding-bottom: 18px; }
 }
 .gallery--compact { columns: 2 260px; max-width: 900px; }
+.project__screen--shot { overflow: hidden; }
+.project__screen--shot::before { display: none; }
+.project__screen--shot img { max-width: none; max-height: none; width: 100%; height: 100%; object-fit: cover; object-position: top center; filter: none; transition: transform 0.8s var(--ease); }
+.project:hover .project__screen--shot img { transform: scale(1.04); }
+.project__screen--light { background: #fff; overflow: hidden; }
+.project__screen--light::before { color: #b9aea3; }
+.project__screen--light img { position: absolute; inset: 0; margin: auto; width: auto; height: 78%; max-width: 80%; max-height: none; object-fit: contain; filter: none; }

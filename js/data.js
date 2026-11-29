@@ -201,10 +201,12 @@ window.SKILLS = [
             desc: "Jeu en ligne à partager entre amis, collègues et en famille. Une application web conçue et mise en ligne de bout en bout, de l'idée au déploiement.",
             tags: ["Next.js", "Supabase"],
             url: "https://moi-au-moins-mu.vercel.app",
+            image: "media/projects/mam.webp",
           },
           {
             name: "Ce portfolio",
-            screen: "YMS",
+            logo: "media/projects/yms-logo.webp",
+            light: true,
             kind: "Site vitrine interactif",
             desc: "Motion design, sons d'interface et galeries interactives : un site pensé comme une expérience, pour présenter mon travail.",
             tags: ["HTML", "CSS", "JavaScript", "Web Audio"],

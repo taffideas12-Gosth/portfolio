@@ -154,7 +154,7 @@
       html += `<div class="projects">${b.items
         .map(
           (p) => `<article class="project">
-            <div class="project__screen">${p.logo ? `<img src="${p.logo}" alt="${esc(p.name)}" />` : `<span>${esc(p.screen || p.name.split(" ")[0])}</span>`}</div>
+            <div class="project__screen${p.image ? " project__screen--shot" : ""}${p.light ? " project__screen--light" : ""}">${p.image ? `<img src="${p.image}" alt="${esc(p.name)}" loading="lazy" />` : p.logo ? `<img src="${p.logo}" alt="${esc(p.name)}" />` : `<span>${esc(p.screen || p.name.split(" ")[0])}</span>`}</div>
             <div class="project__body">
               <small>${esc(p.kind)}</small><h4>${esc(p.name)}</h4><p>${esc(p.desc)}</p>
               <ul class="project__tags">${p.tags.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
