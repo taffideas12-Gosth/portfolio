@@ -70,7 +70,11 @@
 
   /* ---------- Boutons compétences ---------- */
   const countOf = (sk) => sk.blocks.reduce((n, b) => n + (b.type === "clients" ? b.items.reduce((m, c) => m + c.images.length, 0) : b.items.length), 0);
-  const unitOf = (sk) => (sk.blocks[0].type === "projects" ? "projets" : sk.blocks[0].type === "videos" ? "vidéos" : "créations");
+  const unitOf = (sk) => {
+    const types = new Set(sk.blocks.map((b) => b.type));
+    if (types.size > 1) return "créations";
+    return types.has("projects") ? "projets" : types.has("videos") ? "vidéos" : "créations";
+  };
 
   $("#skills").innerHTML = SKILLS.map(
     (sk, i) => `
