@@ -180,7 +180,7 @@ window.SKILLS = [
     tagline: "Des idées transformées en applications.",
     icon: "code",
     intro:
-      "Je conçois des sites et des applications web en m'appuyant sur l'intelligence artificielle. Je pars d'un besoin concret, je définis le parcours et l'identité, puis je pilote le développement jusqu'à une application en ligne, testée et utilisable. Ce portfolio en est d'ailleurs un exemple.",
+      "Je conçois des sites et des applications web en m'appuyant sur l'intelligence artificielle : une marketplace de services, un jeu en ligne, le site d'une entreprise de fret, une bibliothèque numérique… Je pars d'un besoin concret, je définis le parcours et l'identité visuelle, puis je pilote le développement jusqu'à un site en ligne, testé et utilisable. Ce portfolio en est d'ailleurs un exemple.",
     points: ["Applications web", "Sites vitrines", "PWA mobile", "Identité et parcours", "Développement assisté par IA", "Mise en ligne"],
     blocks: [
       {
@@ -202,6 +202,20 @@ window.SKILLS = [
             tags: ["Next.js", "Supabase"],
             url: "https://moi-au-moins-mu.vercel.app",
             image: "media/projects/mam.webp",
+          },
+          {
+            name: "Shiplog International",
+            kind: "Site d'entreprise",
+            desc: "Site d'une entreprise de fret qui achemine des denrées alimentaires d'Abidjan vers le Canada : présentation des services, suivi de colis, tarifs, liste des produits, avis clients et espace de connexion.",
+            tags: ["Site vitrine", "Suivi de colis", "Espace client"],
+            image: "media/projects/shiplog.webp",
+          },
+          {
+            name: "LivroTech",
+            kind: "Bibliothèque en ligne",
+            desc: "Bibliothèque numérique qui donne accès à tous les ouvrages que l'on souhaite : recherche par livre, auteur ou sujet, catalogue, favoris et panier.",
+            tags: ["Catalogue", "Recherche", "Panier"],
+            image: "media/projects/livrotech.webp",
           },
           {
             name: "Ce portfolio",
