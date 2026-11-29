@@ -105,7 +105,6 @@ window.SKILLS = [
           { src: "media/content/nobody-ever.webp", title: "Nobody Ever — Motion Production" },
           { src: "media/content/lyrkyae-mai.webp", title: "Lyrkyae — Excellent mois de mai" },
           { src: "media/content/holy-touch-cinema.webp", title: "Holy Touch — Aimes-tu le cinéma ?" },
-          { src: "media/content/speakup-reprise.webp", title: "Speak'Up Toastmasters Club — Reprise des activités" },
           { src: "media/content/ipc-team-1x-conspiration.webp", title: "Ivoire Paintball Club — Team 1X vs Conspiration" },
           { src: "media/content/ipc-week-end-equipe.webp", title: "Ivoire Paintball Club — Excellent week-end" },
           { src: "media/content/mwiza-premiere-collection.webp", title: "Mwiza — Première collection" },
