@@ -57,7 +57,7 @@ window.SKILLS = [
           {
             name: "Ivoire Paintball Club",
             desc: "Identité de page affirmée : textures africaines, typographies brutes et photos terrain pour donner envie de venir jouer chaque semaine.",
-            images: ["ipc-objectif", "ipc-motivation", "ipc-week-end", "ipc-octobre", "ipc-defis", "ipc-team-vs"],
+            images: ["ipc-objectif", "media/cm/ipc-novembre-bleu.webp", "ipc-motivation", "ipc-week-end", "ipc-octobre", "ipc-defis", "ipc-team-vs"],
           },
           {
             name: "Finéo by ADEC",
@@ -101,7 +101,10 @@ window.SKILLS = [
         type: "gallery",
         title: "Visuels pour les réseaux sociaux",
         items: [
+          { src: "media/content/yms-creativite.webp", title: "YMS — « La créativité dort chez nous »" },
           { src: "media/content/nobody-ever.webp", title: "Nobody Ever — Motion Production" },
+          { src: "media/content/lyrkyae-mai.webp", title: "Lyrkyae — Excellent mois de mai" },
+          { src: "media/content/holy-touch-cinema.webp", title: "Holy Touch — Aimes-tu le cinéma ?" },
           { src: "media/content/speakup-reprise.webp", title: "Speak'Up Toastmasters Club — Reprise des activités" },
           { src: "media/content/ipc-team-1x-conspiration.webp", title: "Ivoire Paintball Club — Team 1X vs Conspiration" },
           { src: "media/content/ipc-week-end-equipe.webp", title: "Ivoire Paintball Club — Excellent week-end" },
@@ -138,6 +141,7 @@ window.SKILLS = [
           { src: "queen-body-pause-beaute", title: "Queen Body — Pause beauté" },
           { src: "bhetegnoa-affiche", title: "Bhétégnoa Festival — Affiche" },
           { src: "media/design/deliii-logo-vert.webp", title: "Deliii — Logo, version verte" },
+          { src: "media/design/deliii-charte.webp", title: "Deliii — Charte graphique : logos, couleurs, typographies et inspiration" },
           { src: "jr-christ-single", title: "JR Christ — « Je vois la distinction »" },
           { src: "queen-body-avant-apres", title: "Queen Body — C'est l'heure de votre pause" },
           { src: "anniv-anne-esther", title: "Anniversaire — Anne-Esther Zagbayou" },
