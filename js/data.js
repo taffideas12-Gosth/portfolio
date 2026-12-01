@@ -266,7 +266,6 @@ window.TIMELINE = [
 ];
 
 window.EDUCATION = [
-  { year: "2024", title: "Certification Community Management", org: "D-Classroom" },
   { year: "2021 — 2022", title: "BTS Communication & Ressources Humaines", org: "Institut des Hautes Études et du Management Samuel Ouly" },
   { year: "2019", title: "Baccalauréat littéraire", org: "Lycée Tiapani Dominique" },
 ];
